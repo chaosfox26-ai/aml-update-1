@@ -1,0 +1,35 @@
+## Interface: 110007, 120005
+## Title: AML |cffffd100Automatic Mute List|r
+## Notes: High-performance communication management with AES-256 security and modular architecture.
+## Author: Veally
+## Version: 3.0.0
+## IconTexture: Interface\AddOns\AML\Main\AML
+## SavedVariables: AML_GlobalDB
+
+# Foundation & Encryption Engine
+Main\Security.lua
+Main\Core 1.lua
+Main\Core 2.lua
+
+# Dynamic Graphical User Interface
+GUI\GUI 1.lua
+GUI\GUI 2.lua
+GUI\GUI 3.lua
+GUI\Tooltips.lua
+
+# Active Filtering & Safety Modules
+Modules Filtering\Term_Filter.lua
+Modules Filtering\Mute_List.lua
+Modules Filtering\Social_Safety.lua
+Modules Filtering\Group_Finder.lua
+Modules Filtering\Channels.lua
+Modules Filtering\Alerts.lua
+
+# System Management & Tracking Modules
+Modules Management\Character_Search.lua
+Modules Management\Import_Export.lua
+Modules Management\Profiles.lua
+Modules Management\Extended_log.lua
+Modules Management\Statistics.lua
+Modules Management\Chat_Extender.lua
+Modules Management\Credits.lua
